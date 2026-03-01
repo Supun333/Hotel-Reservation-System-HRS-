@@ -1,0 +1,33 @@
+:root {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+/* Let MUI Theme/CssBaseline control colors and backgrounds */
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* Links inherit color; MUI handles hover/focus styles */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Better focus visibility for keyboard users */
+:focus-visible {
+  outline: 3px solid rgba(25, 118, 210, 0.6);
+  outline-offset: 2px;
+}

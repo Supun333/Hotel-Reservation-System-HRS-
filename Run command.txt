@@ -1,0 +1,10 @@
+npm i
+
+npm run dev
+
+
+fE  yarn start
+BE nmp i
+
+
+
